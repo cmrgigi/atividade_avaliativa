@@ -6,7 +6,7 @@
     <title>PW3 - Atividade avaliativa</title>
 </head>
 <body>
-    <h3>Agenda de Eventos - Etec de Registro</h3>
+    <h3>Giovanna Emanuele Ferreira Camargo</h3>
     <p>Acesse <a href="api_agenda.php"> para ver o JSON</a> </p>
 
     <form action="recebe.php" method="post">
